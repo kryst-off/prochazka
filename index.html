@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hledáme 10 pejsků · Iniciativa Procházka</title>
+  <meta name="description" content="Zítra vyrážíme. Hledáme deset pejsků, kteří chápou, že některé chvíle se nedají prožít sami." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="kicker">Iniciativa Procházka &middot; Sobota</p>
+      <h1>Hledáme 10&nbsp;pejsků.</h1>
+      <p class="subtitle">Zítra. Jedna procházka. Něco, na co se nezapomíná.</p>
+      <a class="hero-cta" href="#prihlaska">Přihlásit pejska &darr;</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="story">
+      <p class="lead">Existují procházky, na&nbsp;které se chodí. A&nbsp;pak jsou ty, na&nbsp;které se vzpomíná.</p>
+      <p>Naše smečka je zatím malá — dvě fenky, čtyři uši, dva ocasy, kterými každé ráno odhánějí splín. Stačí jim to. Nám ne.</p>
+      <p>Zítra vyrážíme. A&nbsp;věříme, že některé chvíle se prostě nedají prožít sami. Hledáme proto deset dalších pejsků, kteří chápou, že radost se ucítí ocasem dřív než hlavou.</p>
+      <p class="signature">— Holky z&nbsp;fotky</p>
+    </section>
+
+    <section id="prihlaska" class="form-section">
+      <div class="form-wrap">
+        <h2>Přihláška k&nbsp;výzvě</h2>
+        <p class="form-intro">Vyplňte prosím s&nbsp;rozvahou. Každá tlapka se&nbsp;počítá.</p>
+
+        <form id="form" novalidate>
+          <label>
+            <span>Jméno pejska</span>
+            <input type="text" name="jmeno" required autocomplete="off" />
+          </label>
+          <label>
+            <span>Plemeno</span>
+            <input type="text" name="plemeno" required autocomplete="off" />
+          </label>
+          <label>
+            <span>Věk (v&nbsp;psích letech)</span>
+            <input type="text" name="vek" required autocomplete="off" />
+          </label>
+          <label>
+            <span>Oblíbený pamlsek</span>
+            <input type="text" name="pamlsek" autocomplete="off" />
+          </label>
+          <label>
+            <span>Proč by měl jít právě váš pejsek?</span>
+            <textarea name="motivace" rows="4" required></textarea>
+          </label>
+          <label class="checkbox">
+            <input type="checkbox" name="souhlas" required />
+            <span>Souhlasím se&nbsp;zpracováním osobních údajů a&nbsp;případným ňuňáním.</span>
+          </label>
+          <button type="submit">Přihlásit se k&nbsp;výzvě</button>
+        </form>
+
+        <div id="thanks" class="thanks" hidden>
+          <h2>Děkujeme.</h2>
+          <p>Vaše přihláška dorazila do&nbsp;našich srdcí.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Iniciativa Procházka &middot; <em>Bez psů by to byla jen chůze.</em></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
